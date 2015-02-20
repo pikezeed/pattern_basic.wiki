@@ -2,7 +2,7 @@
 ***
 
  1. download Netbean 7.4
- 2. download project form git
+ 2. download project from git
  3. read http://learn.jquery.com/plugins/advanced-plugin-concepts/ <-- create plug in 
 
 ## Example plug in
