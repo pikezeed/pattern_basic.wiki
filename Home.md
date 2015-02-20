@@ -17,4 +17,4 @@
 ***
 1. http://jsfiddle.net/EjZzs/15/
 2. https://www.google.co.th/search?
-3. http://www.barrelny.com/blog/building-a-jquery-slideshow-plugin-from-scratch/
+3. http://www.barrelny.com/blog/building-a-jquery-slideshow-plugin-from-scratch/ <-- **recommend is good practice**
